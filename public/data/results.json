@@ -1,30 +1,26 @@
 {
-  "start_date": "2025-10-02",
-  "end_date": "2026-09-30",
+  "start_date": "2025-11-03",
+  "end_date": "2026-10-30",
   "results": [
     {
-      "ETF": "EIMI.L",
-      "12M Momentum (%)": 25.4
-    },
-    {
-      "ETF": "CNDX.L",
-      "12M Momentum (%)": 23.52
+      "ETF": "IWDA.L",
+      "12M Momentum (%)": 12.12
     },
     {
       "ETF": "CSPX.L",
-      "12M Momentum (%)": 16.24
+      "12M Momentum (%)": 11.95
     },
     {
-      "ETF": "IWDA.L",
-      "12M Momentum (%)": 15.71
+      "ETF": "EIMI.L",
+      "12M Momentum (%)": 10.68
+    },
+    {
+      "ETF": "CNDX.L",
+      "12M Momentum (%)": 10.01
     },
     {
       "ETF": "IB01.L",
-      "12M Momentum (%)": 3.6
-    },
-    {
-      "ETF": "CBU0.L",
-      "12M Momentum (%)": -3.87
+      "12M Momentum (%)": 3.68
     }
   ]
 }
